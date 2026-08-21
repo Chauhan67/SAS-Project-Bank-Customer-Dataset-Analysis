@@ -1,0 +1,64 @@
+                                 First Nonparametric One-way ANOVA Kruskal-Wallis Test
+
+                    Wilcoxon Scores (Rank Sums) for Variable INCOMETOTAL                     
+
+HOUSINGTYPE                 N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+-------------------  --------  -------------  -----------------  ----------------  ----------
+House / apartment          25      1138.5000          1137.5000          110.7300     45.5400
+Municipal apartment        15       666.5000           682.5000           92.1400     44.4300
+With parents               13       525.5000           591.5000           86.9100     40.4200
+Rented apartment           12       664.5000           546.0000           84.0400     55.3800
+Co-op apartment            13       482.0000           591.5000           86.9100     37.0800
+Office apartment           12       618.0000           546.0000           84.0400     51.5000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         4.2359
+DF                      5
+Pr > Chi-Square    0.5160
+P Value            0.5160
+
+           Median Scores (Number of Points Above Median) for Variable INCOMETOTAL            
+
+HOUSINGTYPE                 N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+-------------------  --------  -------------  -----------------  ----------------  ----------
+House / apartment          25        10.0000            11.6700            2.1300      0.4000
+Municipal apartment        15         9.0000             7.0000            1.7700      0.6000
+With parents               13         5.0000             6.0700            1.6700      0.3800
+Rented apartment           12         7.0000             5.6000            1.6200      0.5800
+Co-op apartment            13         4.0000             6.0700            1.6700      0.3100
+Office apartment           12         7.0000             5.6000            1.6200      0.5800
+
+  Median Test (Brown-Mood)  
+
+Statistic              Value
+---------------  -----------
+Chi-Square            4.4520
+DF                         5
+Pr > Chi-Square       0.4863
+Grand Median     157500.0000
+
+             Median Test Group Detail             
+
+HOUSINGTYPE                 N  > Median  <= Median
+-------------------  --------  --------  ---------
+House / apartment          25        10         15
+Municipal apartment        15         9          6
+With parents               13         5          8
+Rented apartment           12         7          5
+Co-op apartment            13         4          9
+Office apartment           12         7          5
+
+                           Median Scores for Variable INCOMETOTAL                            
+
+HOUSINGTYPE                 N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+-------------------  --------  -------------  -----------------  ----------------  ----------
+House / apartment          25        10.0000            11.6700            2.1300      0.4000
+Municipal apartment        15         9.0000             7.0000            1.7700      0.6000
+With parents               13         5.0000             6.0700            1.6700      0.3800
+Rented apartment           12         7.0000             5.6000            1.6200      0.5800
+Co-op apartment            13         4.0000             6.0700            1.6700      0.3100
+Office apartment           12         7.0000             5.6000            1.6200      0.5800
+

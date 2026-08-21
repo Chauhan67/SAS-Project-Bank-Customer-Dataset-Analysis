@@ -1,0 +1,133 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.ASINDT20
+Observations:  90
+Variables:     17
+
+Variables (in alphabetical order):
+
+  #  Variable        Type    Len  Format  Label
+---  --------------  ----  -----  ------  -----
+  1  AGE              Num      8          
+  2  CAMPAIGN         Num      8          
+  3  CHILDRENCOUNT    Num      8          
+  4  CREDITSTATUS    Char      1          
+  5  EDUCATIONLEVEL  Char     29          
+  6  EMAIL           Char      1          
+  7  FAMSIZE          Num      8          
+  8  GENDER          Char      1          
+  9  HOUSINGTYPE     Char     19          
+ 10  ID               Num      8          
+ 11  INCOMETOTAL      Num      8          
+ 12  INCOMETYPE      Char     20          
+ 13  MARITALSTATUS   Char     20          
+ 14  MOBILE          Char      1          
+ 15  OCCUPATION      Char     21          
+ 16  OWNCAR          Char      1          
+ 17  OWNPROPERTY     Char      1          
+
+-------------------------------------------------------------------------------
+
+                                 Listing of Present and Missing Data for Each Variable
+
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+CREDITSTATUS    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+Present                90    100.00           90       100.00
+
+                                     Cumulative    Cumulative
+GENDER     Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Present           90    100.00           90       100.00
+
+                                     Cumulative    Cumulative
+OWNCAR     Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Present           90    100.00           90       100.00
+
+                                         Cumulative    Cumulative
+OWNPROPERTY    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+Present               90    100.00           90       100.00
+
+                                        Cumulative    Cumulative
+INCOMETYPE    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+Present              90    100.00           90       100.00
+
+                                            Cumulative    Cumulative
+EDUCATIONLEVEL    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Present                  90    100.00           90       100.00
+
+                                           Cumulative    Cumulative
+MARITALSTATUS    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+Present                 90    100.00           90       100.00
+
+                                         Cumulative    Cumulative
+HOUSINGTYPE    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+Present               90    100.00           90       100.00
+
+                                     Cumulative    Cumulative
+MOBILE     Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Present           90    100.00           90       100.00
+
+                                     Cumulative    Cumulative
+EMAIL      Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Present           90    100.00           90       100.00
+
+                                        Cumulative    Cumulative
+OCCUPATION    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+Missing              24     26.67           24        26.67
+Present              66     73.33           90       100.00
+
+                                     Cumulative    Cumulative
+ID         Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Present           90    100.00           90       100.00
+
+                                     Cumulative    Cumulative
+AGE        Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Present           90    100.00           90       100.00
+
+                                      Cumulative    Cumulative
+CAMPAIGN    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+Present            90    100.00           90       100.00
+
+                                           Cumulative    Cumulative
+CHILDRENCOUNT    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+Present                 90    100.00           90       100.00
+
+                                     Cumulative    Cumulative
+FAMSIZE    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Present           90    100.00           90       100.00
+
+                                         Cumulative    Cumulative
+INCOMETOTAL    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+Present               90    100.00           90       100.00
+                                                  The MEANS Procedure
+
+ Variable             N   N Miss             Minimum             Maximum                Mean
+ -------------------------------------------------------------------------------------------
+ ID                  90        0     5008891.0000000     5146472.0000000     5080118.6777778
+ AGE                 90        0          24.0000000          93.0000000          40.2888889
+ CAMPAIGN            90        0           0.0000000          53.0000000           2.9777778
+ CHILDRENCOUNT       90        0           0.0000000           3.0000000           0.4333333
+ FAMSIZE             90        0           1.0000000           5.0000000           2.1333333
+ INCOMETOTAL         90        0       33300.0000000      540000.0000000      176245.0000000
+ -------------------------------------------------------------------------------------------
+
