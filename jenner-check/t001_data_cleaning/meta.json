@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_cleaning",
+  "source_file": "BankCustomerData_EDA-StatisticalAnalysis_SAS-Studio.sas",
+  "source_blob_sha": "3d79631e0123c97af7a1b92c05732b9fe4c6c958",
+  "source_commit": "fb6d9ad41d12b127355e2f4a9186a234cfdefc10",
+  "notes": "PROC CONTENTS + PROC FORMAT + PROC FREQ (missing-data listing) + PROC MEANS from section 1 (data exploration/cleaning). LIBNAME/FILENAME hardcoded SAS Studio path replaced with a bundled sample of the repo's own DataofBankCustomer.csv (90 stratified rows) inlined via DATALINES."
+}

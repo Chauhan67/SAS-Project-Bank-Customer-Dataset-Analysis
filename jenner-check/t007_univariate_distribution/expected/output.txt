@@ -1,0 +1,447 @@
+                               First Nonparametric One-way ANOVA Distribution Examination
+
+                        HOUSINGTYPE=Co-op apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+N                                 13    Sum Weights                       13
+Mean                   154038.461538    Sum Observations      2002500.000000
+Std Deviation           69523.515668    Variance              4833519230.769231
+Skewness                    0.788042    Kurtosis                   -0.549106
+Uncorrected SS        366464250000.000000    Corrected SS          58002230769.230774
+Coeff Variation            45.133868    Std Error Mean          19282.353892
+
+               Basic Statistical Measures                
+
+Location                 Variability                     
+--------  -------------  -------------  -----------------
+Mean      154038.461538  Std Deviation       69523.515668
+Median    121500.000000  Variance       4833519230.769231
+Mode      121500.000000  Range              225000.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min       67500.000000
+1%           67500.000000
+5%           67500.000000
+10%          90000.000000
+25% Q1      112500.000000
+50% Median  121500.000000
+75% Q3      225000.000000
+90%         238500.000000
+95%         292500.000000
+99%         292500.000000
+100% Max    292500.000000
+
+              Extreme Observations              
+
+        Lowest                   Highest
+        Value       Obs          Value       Obs
+-------------  --------  -------------  --------
+ 67500.000000         6  157500.000000         9
+ 90000.000000         2  225000.000000        13
+ 90000.000000        10  229500.000000         7
+112500.000000         5  238500.000000        12
+121500.000000         3  292500.000000         1
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.892096663  0.10420499
+Kolmogorov-Smirnov  0.223281609  0.469362021
+Anderson-Darling    0.675770171      0.05
+Cramer-von Mises    0.127600903  0.470874662
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.988571    Pr > |t|    <.0001
+                                    Sign           M       6.5    Pr >= |M|   0.0002
+                                    Signed Rank    S      45.5    Pr >= |S|   0.0002
+
+
+                        HOUSINGTYPE=House / apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+N                                 25    Sum Weights                       25
+Mean                   168930.000000    Sum Observations      4223250.000000
+Std Deviation           66511.258445    Variance              4423747500.000000
+Skewness                    3.316739    Kurtosis                   13.909873
+Uncorrected SS        819603562500.000000    Corrected SS          106169940000.000000
+Coeff Variation            39.372082    Std Error Mean          13302.251689
+
+               Basic Statistical Measures                
+
+Location                 Variability                     
+--------  -------------  -------------  -----------------
+Mean      168930.000000  Std Deviation       66511.258445
+Median    157500.000000  Variance       4423747500.000000
+Mode      135000.000000  Range              369000.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min       81000.000000
+1%           81000.000000
+5%          135000.000000
+10%         135000.000000
+25% Q1      135000.000000
+50% Median  157500.000000
+75% Q3      180000.000000
+90%         225000.000000
+95%         225000.000000
+99%         450000.000000
+100% Max    450000.000000
+
+              Extreme Observations              
+
+        Lowest                   Highest
+        Value       Obs          Value       Obs
+-------------  --------  -------------  --------
+ 81000.000000        16  180000.000000        18
+135000.000000         4  202500.000000         2
+135000.000000         7  225000.000000        10
+135000.000000        12  225000.000000        15
+135000.000000        13  450000.000000         5
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.631849269  0.000001
+Kolmogorov-Smirnov  0.273906141  0.037833311
+Anderson-Darling    2.775038467    0.0001
+Cramer-von Mises    0.481618295  0.04351621
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.69935    Pr > |t|    <.0001
+                                    Sign           M      12.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     162.5    Pr >= |S|   <.0001
+
+
+                        HOUSINGTYPE=Municipal apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                   168000.000000    Sum Observations      2520000.000000
+Std Deviation           90058.909292    Variance              8110607142.857142
+Skewness                    0.770606    Kurtosis                    0.828610
+Uncorrected SS        536908500000.000000    Corrected SS          113548500000.000000
+Coeff Variation            53.606494    Std Error Mean          23253.110391
+
+               Basic Statistical Measures                
+
+Location                 Variability                     
+--------  -------------  -------------  -----------------
+Mean      168000.000000  Std Deviation       90058.909292
+Median    180000.000000  Variance       8110607142.857142
+Mode       67500.000000  Range              333000.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 2.
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min       49500.000000
+1%           49500.000000
+5%           49500.000000
+10%          67500.000000
+25% Q1       76500.000000
+50% Median  180000.000000
+75% Q3      202500.000000
+90%         270000.000000
+95%         382500.000000
+99%         382500.000000
+100% Max    382500.000000
+
+              Extreme Observations              
+
+        Lowest                   Highest
+        Value       Obs          Value       Obs
+-------------  --------  -------------  --------
+ 49500.000000        11  202500.000000         4
+ 67500.000000         1  202500.000000         7
+ 67500.000000         3  247500.000000        10
+ 76500.000000         2  270000.000000         6
+112500.000000        15  382500.000000         9
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.935426966  0.328328541
+Kolmogorov-Smirnov  0.150829265  0.83590594
+Anderson-Darling    0.337156152      0.15
+Cramer-von Mises    0.044133975  0.917258394
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   7.22484    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                        HOUSINGTYPE=Office apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                   186900.000000    Sum Observations      2242800.000000
+Std Deviation           89008.079306    Variance              7922438181.818182
+Skewness                    0.725358    Kurtosis                    1.152907
+Uncorrected SS        506326140000.000000    Corrected SS          87146820000.000000
+Coeff Variation            47.623370    Std Error Mean          25694.419274
+
+               Basic Statistical Measures                
+
+Location                 Variability                     
+--------  -------------  -------------  -----------------
+Mean      186900.000000  Std Deviation       89008.079306
+Median    168750.000000  Variance       7922438181.818182
+Mode      135000.000000  Range              340200.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min       33300.000000
+1%           33300.000000
+5%           33300.000000
+10%         135000.000000
+25% Q1      139500.000000
+50% Median  168750.000000
+75% Q3      220500.000000
+90%         315000.000000
+95%         373500.000000
+99%         373500.000000
+100% Max    373500.000000
+
+              Extreme Observations              
+
+        Lowest                   Highest
+        Value       Obs          Value       Obs
+-------------  --------  -------------  --------
+ 33300.000000        12  180000.000000         4
+135000.000000         2  202500.000000         3
+135000.000000        10  238500.000000         1
+144000.000000         7  315000.000000         6
+148500.000000        11  373500.000000         5
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.917175022  0.26337258
+Kolmogorov-Smirnov  0.197562145  0.667701657
+Anderson-Darling    0.565084164       0.1
+Cramer-von Mises    0.105334342  0.566569799
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.273953    Pr > |t|    <.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+
+                        HOUSINGTYPE=Rented apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+N                                 12    Sum Weights                       12
+Mean                   231000.000000    Sum Observations      2772000.000000
+Std Deviation          136361.318162    Variance              18594409090.909092
+Skewness                    0.920341    Kurtosis                    1.031234
+Uncorrected SS        844870500000.000000    Corrected SS          204538500000.000000
+Coeff Variation            59.030874    Std Error Mean          39364.121874
+
+                Basic Statistical Measures                
+
+Location                 Variability                      
+--------  -------------  -------------  ------------------
+Mean      231000.000000  Std Deviation       136361.318162
+Median    220500.000000  Variance       18594409090.909092
+Mode      270000.000000  Range               495000.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min       45000.000000
+1%           45000.000000
+5%           45000.000000
+10%         112500.000000
+25% Q1      130500.000000
+50% Median  220500.000000
+75% Q3      299250.000000
+90%         360000.000000
+95%         540000.000000
+99%         540000.000000
+100% Max    540000.000000
+
+              Extreme Observations              
+
+        Lowest                   Highest
+        Value       Obs          Value       Obs
+-------------  --------  -------------  --------
+ 45000.000000        12  270000.000000         9
+112500.000000         5  297000.000000         7
+126000.000000         6  301500.000000         2
+135000.000000         4  360000.000000        11
+144000.000000        10  540000.000000         3
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.924451509  0.324981636
+Kolmogorov-Smirnov  0.170034155  0.822991573
+Anderson-Darling    0.408939788      0.15
+Cramer-von Mises    0.063217544  0.803202207
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.868288    Pr > |t|    0.0001
+                                    Sign           M         6    Pr >= |M|   0.0005
+                                    Signed Rank    S        39    Pr >= |S|   0.0005
+
+
+                        HOUSINGTYPE=With parents
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+N                                 13    Sum Weights                       13
+Mean                   161653.846154    Sum Observations      2101500.000000
+Std Deviation           76112.138929    Variance              5793057692.307693
+Skewness                    1.026059    Kurtosis                    0.868736
+Uncorrected SS        409232250000.000000    Corrected SS          69516692307.692307
+Coeff Variation            47.083407    Std Error Mean          21109.709199
+
+               Basic Statistical Measures                
+
+Location                 Variability                     
+--------  -------------  -------------  -----------------
+Mean      161653.846154  Std Deviation       76112.138929
+Median    157500.000000  Variance       5793057692.307693
+Mode      112500.000000  Range              270000.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min       67500.000000
+1%           67500.000000
+5%           67500.000000
+10%          90000.000000
+25% Q1      112500.000000
+50% Median  157500.000000
+75% Q3      202500.000000
+90%         247500.000000
+95%         337500.000000
+99%         337500.000000
+100% Max    337500.000000
+
+              Extreme Observations              
+
+        Lowest                   Highest
+        Value       Obs          Value       Obs
+-------------  --------  -------------  --------
+ 67500.000000         4  180000.000000        11
+ 90000.000000         1  202500.000000        12
+ 99000.000000         7  225000.000000         3
+112500.000000         2  247500.000000        13
+112500.000000         6  337500.000000         5
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.918232776  0.237425613
+Kolmogorov-Smirnov  0.202336685  0.592508812
+Anderson-Darling    0.424335047      0.15
+Cramer-von Mises    0.064728076  0.792999677
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.657796    Pr > |t|    <.0001
+                                    Sign           M       6.5    Pr >= |M|   0.0002
+                                    Signed Rank    S      45.5    Pr >= |S|   0.0002
+
